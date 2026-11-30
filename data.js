@@ -12,8 +12,8 @@
       FP1 sessions = F1 practice outings (100 km or more) in 2025 and 2026.
       Each is worth 1 licence point, capped at 10. Add 1 after each FP1 run.
    ============================================================ */
-const UPDATED="2026-11-23";
-const UPDATED_NOTE="After Las Vegas GP";
+const UPDATED="2026-11-30";
+const UPDATED_NOTE="After Qatar GP";
 
 const TEAMS={ "McLaren":"#ff8000","Mercedes":"#27f4d2","Red Bull":"#3671c6","Ferrari":"#e8002d","Williams":"#64c4ff",
   "Racing Bulls":"#6692ff","Aston Martin":"#229971","Haas":"#b6babd","Audi":"#9b0000","Alpine":"#0093cc","Cadillac":"#c9a227"};
@@ -67,20 +67,20 @@ const DRIVERS=[
 
 const SL={F2:[40,40,40,30,20,10,8,6,4,3],F3:[30,25,20,15,12,9,7,5,3,2]};
 const SERIES={
- F2:{status:"2026 season in progress, standings after the Baku double-header. Positions and points are provisional until the Abu Dhabi finale.",
+ F2:{status:"2026 season in progress, standings after the Lusail (Qatar) round. One round left: the Abu Dhabi finale, where only Dunne and Tsolov can still win the title.",
   rows:[
-   ["Rafael Câmara","Invicta Racing",207,0,"F1 debut for Haas at São Paulo GP; Haas seat confirmed for 2027",1],
-   ["Nikola Tsolov","Campos Racing",200,25,"Banked 25 as 2025 F3 runner-up",1],
-   ["Alex Dunne","Rodin Motorsport",189,0,"",2],
-   ["Gabriele Minì","MP Motorsport",163,0,"",1],
+   ["Alex Dunne","Rodin Motorsport",219,0,"",2],
+   ["Nikola Tsolov","Campos Racing",213,25,"Banked 25 as 2025 F3 runner-up",1],
+   ["Rafael Câmara","Invicta Racing",207,0,"F1 debut for Haas at São Paulo GP; Haas seat confirmed for 2027",2],
+   ["Gabriele Minì","MP Motorsport",175,0,"",1],
+   ["Noel León","Campos Racing",157,0,"",0],
    ["Dino Beganovic","DAMS Lucas Oil",137,0,"Ferrari F1 reserve for 2027",4],
-   ["Noel León","Campos Racing",133,0,"",0],
-   ["Martinius Stenshorne","Rodin Motorsport",107,0,"",0],
-   ["Joshua Dürksen","Invicta Racing",90,0,"",0],
-   ["Kush Maini","ART Grand Prix",90,0,"",0],
-   ["Laurens van Hoepen","Trident",90,0,"",0],
-   ["Tasanapol Inthraphuvasak","ART Grand Prix",71,0,"",0],
-   ["Ritomo Miyata","Hitech",70,0,"",0]]},
+   ["Martinius Stenshorne","Rodin Motorsport",118,0,"",0],
+   ["Joshua Dürksen","Invicta Racing",100,0,"",0],
+   ["Laurens van Hoepen","Trident",96,0,"",0],
+   ["Kush Maini","ART Grand Prix",94,0,"",0],
+   ["Ritomo Miyata","Hitech",82,0,"",0],
+   ["Tasanapol Inthraphuvasak","ART Grand Prix",71,0,"",0]]},
  F3:{status:"2026 season complete. Ugo Ugochukwu won the title by 14 points at the Madring finale in September.",
   rows:[
    ["Ugo Ugochukwu","Campos Racing",159,0,"2026 F3 champion",0],
