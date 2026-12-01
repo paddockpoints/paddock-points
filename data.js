@@ -71,7 +71,7 @@ const SERIES={
   rows:[
    ["Alex Dunne","Rodin Motorsport",219,0,"",2],
    ["Nikola Tsolov","Campos Racing",213,25,"Banked 25 as 2025 F3 runner-up",1],
-   ["Rafael Câmara","Invicta Racing",207,0,"F1 debut for Haas at São Paulo GP; Haas seat confirmed for 2027",2],
+   ["Rafael Câmara","Invicta Racing",207,0,"F1 debut for Haas at São Paulo GP; Haas seat confirmed for 2027",1],
    ["Gabriele Minì","MP Motorsport",175,0,"",1],
    ["Noel León","Campos Racing",157,0,"",0],
    ["Dino Beganovic","DAMS Lucas Oil",137,0,"Ferrari F1 reserve for 2027",4],
