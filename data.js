@@ -74,7 +74,7 @@ const SERIES={
    ["Rafael Câmara","Invicta Racing",207,0,"F1 debut for Haas at São Paulo GP; Haas seat confirmed for 2027",1],
    ["Gabriele Minì","MP Motorsport",183,0,"",1],
    ["Noel León","Campos Racing",168,0,"",0],
-   ["Dino Beganovic","DAMS Lucas Oil",162,0,"Ferrari F1 reserve for 2027",4],
+   ["Dino Beganovic","DAMS Lucas Oil",161,0,"Ferrari F1 reserve for 2027",4],
    ["Martinius Stenshorne","Rodin Motorsport",118,0,"",0],
    ["Laurens van Hoepen","Trident",106,0,"",0],
    ["Joshua Dürksen","Invicta Racing",105,0,"",0],
